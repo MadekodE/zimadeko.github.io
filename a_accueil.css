@@ -1,0 +1,135 @@
+{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: white;
+}
+
+header {
+	background-color: #000;
+	color: #fff;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 40px;
+}
+
+header .logo {
+	font-size: 1.5em;
+	font-weight: bold;
+}
+
+header ul {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+header ul li a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+header ul li a:hover {
+	text-decoration: underline;
+}
+
+.accueil-container {
+	display: flex;
+	height: calc(100vh - 80px);
+}
+
+.gauche {
+	flex: 1;
+	  background-image: url
+	  background-size: cover;
+	  background-position: center;
+	  color: white;
+	  padding: 40px;
+	  display: flex;
+	  align-items: center;
+}
+
+.gauche section {
+	  background-color: rgba(0, 0, 0, 0.6); 
+	  padding: 20px;
+	  border-radius: 10px;
+}
+
+
+.gauche h1 {
+	  font-size: 2em;
+	  margin-bottom: 10px;
+}
+
+.droite {
+	  flex: 1;
+	  display: flex;
+	  align-items: center;
+	  justify-content: center;
+	  background-color: white;
+}
+
+.droite img {
+	  max-width: 90%;
+	  height: auto;
+}
+
+.gauche {
+	  flex: 1;
+	  background-size: cover;
+	  background-position: center;
+	  color: white;
+	  padding: 40px;
+	  display: flex;
+	  align-items: center;
+}
+
+.gauche h1 {
+	  font-size: 2em;
+	  margin-bottom: 10px;
+}
+
+.droite {
+	  flex: 1;
+	  display: flex;
+	  align-items: center;
+	  justify-content: center;
+	  background-color: white;
+}
+
+.droite img {
+	  max-width: 90%;
+	  height: auto;
+}
+
+.footer {
+	  background-color: #f2f2f2;
+	  padding: 15px 30px;
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  font-size: 14px;
+	  position: fixed;
+	  width: 100%;
+	  bottom: 0;
+	  left: 0;
+	  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+	  box-sizing: border-box;
+}
+
+.footer .prenom {
+	  color: #000000;
+	  font-weight: bold;
+}
+
+.footer .droits {
+	font-style: italic;
+}
+
+

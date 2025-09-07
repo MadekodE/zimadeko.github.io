@@ -1,0 +1,113 @@
+{
+	  margin: 0;
+	  padding: 0;
+	  box-sizing: border-box;
+}
+
+body {
+	  font-family: Arial, sans-serif;
+	  background-color: white;
+}
+
+header {
+	  background-color: #000;
+	  color: #fff;
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  padding: 20px 40px;
+}
+
+header .logo {
+	  font-size: 1.5em;
+	  font-weight: bold;
+}
+
+header ul {
+	  list-style: none;
+	  display: flex;
+	  gap: 20px;
+}
+
+header ul li a {
+	  color: white;
+	  text-decoration: none;
+	  font-weight: bold;
+}
+
+header ul li a:hover {
+	text-decoration: underline;
+}
+
+.apropos {
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  padding: 60px 80px;
+	  background-color: #f9f9f9;
+	  gap: 40px;
+}
+
+.texte {
+	flex: 1;
+}
+
+.texte h2 {
+	margin-bottom: 20px;
+}
+
+.texte p {
+	line-height: 1.6;
+}
+
+.btn {
+	display: inline-block;
+	  margin-top: 20px;
+	  padding: 10px 15px;
+	  background-color: #007BFF;
+	  color: white;
+	  text-decoration: none;
+	  border-radius: 5px;
+}
+
+.photo {
+	flex-shrink: 0;
+}
+
+.photo img {
+	  width: 220px;
+	  height: 220px;
+	  border-radius: 50%;
+	  object-fit: cover;
+	  border: 4px solid #00d3d3;
+	  display: block;
+}
+
+.footer {
+	  background-color: #f2f2f2;
+	  padding: 15px 30px;
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  font-size: 14px;
+	  position: fixed;
+	  width: 100%;
+	  bottom: 0;
+	  left: 0;
+	  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+	  box-sizing: border-box;
+}
+
+.footer .prenom {
+	color: #000000;
+	font-weight: bold;
+}
+
+.footer .droits {
+	font-style: italic;
+}
+  
+body {
+	padding-bottom: 60px;
+}
+

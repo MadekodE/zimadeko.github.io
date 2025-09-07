@@ -1,0 +1,138 @@
+{
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f9fc;
+    color: #333;
+}
+
+section.skills {
+    padding: 50px 10%;
+    background: white;
+}
+
+section.skills h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #2b2d42;
+    }
+
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.skills-column h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #2b8cf4;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-label {
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 14px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    width: 0%;
+    background: #2b8cf4;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+
+@media(max-width: 768px) {
+    .skills-container {
+    grid-template-columns: 1fr;
+}
+    }
+	
+header {
+	  background-color: #000;
+	  color: #fff;
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  padding: 20px 40px;
+}
+
+header .logo {
+	  font-size: 1.5em;
+	  font-weight: bold;
+}
+
+header ul {
+	  list-style: none;
+	  display: flex;
+	  gap: 20px;
+}
+
+header ul li a {
+	  color: white;
+	  text-decoration: none;
+	  font-weight: bold;
+}
+
+header ul li a:hover {
+	text-decoration: underline;
+}
+
+.projet {
+	  background-color: #fff;
+	  padding: 30px;
+	  border-radius: 10px;
+	  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	  max-width: 800px;
+	  margin: 0 auto;
+	  text-align: center;
+}
+
+.projet h2 {
+	  margin-bottom: 20px;
+	  color: #3498db;
+}
+
+.projet p {
+	  margin-bottom: 25px;
+	  font-size: 18px;
+}
+
+.footer {
+	  background-color: #f2f2f2;
+	  padding: 15px 30px;
+	  display: flex;
+	  justify-content: space-between;
+	  align-items: center;
+	  font-size: 14px;
+	  position: fixed;
+	  width: 100%;
+	  bottom: 0;
+	  left: 0;
+	  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+	  box-sizing: border-box;
+}
+
+.footer .prenom {
+	  color: #000000;
+	  font-weight: bold;
+}
+
+.footer .droits {
+	font-style: italic;
+}
